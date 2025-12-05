@@ -12,7 +12,7 @@ sources = [
 ]
 
 shared_library(
-  'gstreamer-1.0-shmringbuffers',
+  'gstshmringbuffersink',
   sources,
   dependencies: [gst_dep, gst_video_dep, shm_ringbuffers_dep],
   install: true,

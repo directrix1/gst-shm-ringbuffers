@@ -15,9 +15,6 @@ enum
   PROP_BPP,
 };
 
-#define DEFAULT_NUM_BUFFERS 8
-#define DEFAULT_DROP_IF_FULL TRUE
-
 /* Forward declarations */
 static void     gst_shm_rb_sink_set_property (GObject *object,
                                               guint prop_id,

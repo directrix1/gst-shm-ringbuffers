@@ -33,7 +33,7 @@ struct _GstShmRBSink {
   /* shm_ringbuffers handles */
   SRBHandle              srb_handle;
   struct ShmRingBuffer  *ring;     /* per-ring handle */
-  size_t         ring_buf_size;
+  size_t                 ring_buf_size;
 };
 
 struct _GstShmRBSinkClass {

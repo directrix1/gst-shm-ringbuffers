@@ -1,6 +1,10 @@
 #include <gst/gst.h>
 #include "gstshmringbuffersink.h"
 
+#ifndef PACKAGE
+#define PACKAGE "shmringbuffersink"
+#endif
+
 static gboolean
 plugin_init (GstPlugin *plugin)
 {
