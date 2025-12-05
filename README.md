@@ -6,7 +6,7 @@ A GStreamer video sink that pipes RGBA video frames into an [shm_ringbuffer](htt
 Building
 ========
 
-This software currently requires a POSIX based shared memory implementation to function (so probably not Windows at the moment?). It is written in C and uses [Meson Build system](https://mesonbuild.com/).
+This software currently requires a POSIX based shared memory implementation to function (so probably not Windows at the moment?), GStreamer, and [shm_ringbuffers](https://github.com/directrix1/shm_ringbuffers) to be available. It is written in C and uses [Meson Build system](https://mesonbuild.com/).
 
 To build run (from within the source tree):
 
